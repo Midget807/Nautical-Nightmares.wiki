@@ -30,5 +30,7 @@ Each point of pressure resistance adds 125 blocks to their maximum depth.
 Additional dive gear set bonuses will be added on top of the pressure resistance stat. 
 The strongest dive suit, Reinforced Nether-Auric Steel, will allow players to descend to the sea floor (3200 blocks). 
 
+Pressure will also determines blocks can be u buṯ 
+
 # Hydrothermal
 Hot areas such as lava and hydrothermal vents will surrounding boil water. This water can cause lots of damage for eh player if exposed directly to the source. 
