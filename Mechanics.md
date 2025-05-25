@@ -15,6 +15,8 @@ The Abyssopelagic zone is the bottom of the ocean, characterised by the pitch bl
 ### Hadopelagic
 Within the trenches at the bottom of the Abyssopelagic is the Hadopelagic zone. Very few animals can survive these depths due to the pressure. But you know what they say, pressure makes diamonds, or maybe something else. 
 
+<img width="478" alt="Depth Chart" src="https://github.com/user-attachments/assets/9de23fca-5fbf-4ff8-b0d6-7a0708d864fa" />
+
 # Pressure
 Pressure is a key mechanic of Nautical Nightmares. Players who have a good understanding of its workings will find it easier to navigate and explore the depths. 
 Pressure is directly linked to the players y-level underwater. The highest point of the sea roof in the Mesopelagic is at y=0. 
