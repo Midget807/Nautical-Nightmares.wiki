@@ -1,7 +1,7 @@
 # Depth Zones
 Nautical Nightmares is broken up into three district zone, each of deeper than the previous: Mesopelagic, Bathypelagic, Abyssopelagic. 
 Each zone is made of a “water height” sandwiched between two “transition heights”. The water height is what players explore within. The transition heights are areas that players travel through to access respective zones above or below their current. 
-For example: Above the Mesopelagic zone is the sea roof which is the transition zone towards the vanilla sea floor. Players must find and travel through openings in the sea roof that lead to sink holes in the overworld. To enter the Bathypelagic zone, players must descend below the water height and keep descending into the lower transition height. One they have crossed this transition height, they will enter the top Bathypelagic’s water height immediately. 
+For example: Above the Mesopelagic zone is the sea roof which is the transition zone towards the vanilla sea floor. Players must find and travel through openings in the sea roof that lead to sink holes in the overworld. To enter the Bathypelagic zone, players must descend below the water height and keep descending into the lower transition height. One they have crossed this transition height; they will enter the top Bathypelagic’s water height immediately. 
 
 ### Mesopelagic
 The Mesopelagic zone is characterised by the luminous colonies that inhabit the sea roof. It has a water height of 512 blocks, an upper transition height of 128 blocks and lower transition height of 128 blocks. 
@@ -13,7 +13,7 @@ The Bathypelagic zone is an expanse of open ocean characterised by fantastical b
 The Abyssopelagic zone is the bottom of the ocean, characterised by the pitch black light levels and crushing pressure. It’s home to all realms of extremities. It has a water height of 1024 blocks and an upper transition height of 128 blocks. Along the sea floor, players may come across enormous trenches... because of course this isn’t the true bottom of the ocean.
 
 ### Hadopelagic
-Within the trenches at the bottom of the Abyssopelagic is the Hadopelagic zone. Very few animals can survive these depth due to the pressure. But you know what they say; pressure makes diamonds, or maybe something else. 
+Within the trenches at the bottom of the Abyssopelagic is the Hadopelagic zone. Very few animals can survive these depths due to the pressure. But you know what they say, pressure makes diamonds, or maybe something else. 
 
 # Pressure
 Pressure is a key mechanic of Nautical Nightmares. Players who have a good understanding of its workings will find it easier to navigate and explore the depths. 
@@ -30,7 +30,7 @@ Each point of pressure resistance adds 125 blocks to their maximum depth.
 Additional dive gear set bonuses will be added on top of the pressure resistance stat. 
 The strongest dive suit, Reinforced Nether-Auric Steel, will allow players to descend to the sea floor (3200 blocks). 
 
-Pressure will also determines blocks can be u buṯ 
+Pressure will also determine which blocks players can build with. The harder a block is, the more pressure it can withstand. Blocks will be added to their respective depth zone tags, which can be viewed with mods such as JEI, REI and EMI.
 
-# Hydrothermal
-Hot areas such as lava and hydrothermal vents will surrounding boil water. This water can cause lots of damage for eh player if exposed directly to the source. 
+# Hydrothermals
+Hot areas such as lava and hydrothermal vents will boil surrounfing water. This water will cause lots of damage to the player if exposed directly to the source. 
