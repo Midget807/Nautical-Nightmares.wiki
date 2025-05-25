@@ -8,8 +8,7 @@ Dive gear is used to descend deeper into the ocean. The better the dive gear the
 - Reinforced Netherite Alloy
 - Auralite
 
-# Alloys
-### Ferric Steel
+These alloys are made in the 
 
 # Auralite
 ### Ore
