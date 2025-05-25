@@ -8,6 +8,9 @@ Dive gear is used to descend deeper into the ocean. The better the dive gear the
 - Reinforced Netherite Alloy
 - Auralite
 
+# Alloys
+### Ferric Steel
+
 # Auralite
 ### Ore
 A new material that can only be found in the deepest parts of the abyss. Its unique properties make it the most pressure & heat resistant armor. 
