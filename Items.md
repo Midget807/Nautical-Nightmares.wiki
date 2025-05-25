@@ -8,7 +8,7 @@ Dive gear is used to descend deeper into the ocean. The better the dive gear the
 - Reinforced Netherite Alloy
 - Auralite
 
-These alloys are made in the 
+These alloys are made in the [forge](https://github.com/Midget807/Nautical-Nightmares/wiki/Blocks#forge).
 
 # Auralite
 ### Ore
