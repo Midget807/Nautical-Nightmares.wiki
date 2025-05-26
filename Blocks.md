@@ -9,10 +9,10 @@ Made by alloying iron nuggets and copper.
 Made by alloying iron ingots and coal
 
 ### Auric Steel
-Made by alloying gold and ferric copper. Reinforced with gold nugget. 
+Made by alloying gold nuggets and steel. Reinforced with gold nugget. 
 
 ### Auric Alloy
-Made by alloying gold ingots and ferric copper
+Made by alloying auric steel and ferric copper.
 
 ### Netherite Alloy
-Made by alloying netherite and auric steel. Reinforced with netherite scrap. 
+Made by alloying netherite and auric alloy.
