@@ -1,11 +1,11 @@
 # Dive Gear
-Dive gear is used to descend deeper into the ocean. The better the dive gear the deeper you can go. They will directly add to your pressure resistance stat (just like armor) and bonuses are granted for wearing a full set. Each material type dive gear can be reinforced for deeper diving at less expense. The tiers of dive gear are as follows:
+Dive gear is used to descend deeper into the ocean. The better the dive gear the deeper you can go. They will directly add to your pressure resistance stat (just like armor) and bonuses are granted for wearing a full set. The tiers of dive gear are as follows:
+- Copper
 - Ferric Copper
-- Reinforced Ferric Copper
+- Steel
 - Auric Steel
-- Reinforced Auric Steel
+- Auric Alloy 
 - Netherite Alloy
-- Reinforced Netherite Alloy
 - Auralite
 
 These alloys are made in the [forge](https://github.com/Midget807/Nautical-Nightmares/wiki/Blocks#forge).
