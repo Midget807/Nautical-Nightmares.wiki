@@ -24,13 +24,12 @@ The maximum depth of the player is determined by:
 - the pressure resistance stat (provided by armor and dive gear)
 - additional full dive suit set bonuses  
 
-When diving too deep, the player will enter narcosis and begin to lose their senses. This occurs in a 32 block range beyond their maximum depth. One under full narcosis the player will be unable to move and will sink to their doom. 
-If the player descends below the narcosis depth, their armor will take lots of damage. Once it breaks, so will they. 
+When diving too deep, the player will enter narcosis and begin to lose their senses. This occurs in a 32 block range beyond their maximum depth. Once under full narcosis the player will be unable to move and will sink to their doom. 
+If the player descends below the narcosis depth, their armor will also take lots of damage. Once it breaks, so will they. 
 
-Armorless players can dive up to 256 blocks. 
-Each point of pressure resistance adds 125 blocks to their maximum depth. 
-Additional dive gear set bonuses will be added on top of the pressure resistance stat. 
-The strongest dive suit, Reinforced Nether-Auric Steel, will allow players to descend to the sea floor (3200 blocks). 
+Armorless players can dive down to 256 blocks. 
+Each point of pressure resistance adds 120 blocks to their maximum depth. The maximum amount for pressure resistance is 30 which enables players to dive down to 3856 blocks (3600 blocks below the free diving limit). This is exclusive of set bonuses. 
+Additional dive gear set bonuses will be added on top of the pressure resistance stat.  
 
 Pressure will also determine which blocks players can build with. The harder a block is, the more pressure it can withstand. Blocks will be added to their respective depth zone tags, which can be viewed with mods such as JEI, REI and EMI.
 
